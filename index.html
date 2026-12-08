@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieMate - Movie Recommendations</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>🎬 MovieMate</h1>
+
+        <p>Find your next favourite movie!</p>
+
+        <h3>Select your favourite genre:</h3>
+
+        <select id="genre">
+            <option value="">Choose a genre</option>
+            <option value="Romance">Romance</option>
+            <option value="Action">Action</option>
+            <option value="Comedy">Comedy</option>
+            <option value="Horror">Horror</option>
+        </select>
+
+        <button onclick="recommendMovies()">Recommend Movies</button>
+
+        <div id="results">
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
